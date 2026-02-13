@@ -4,3 +4,7 @@ function getName(name)
 {
     return name;
 }
+function get_rollno()
+{
+    return roll_Number;
+}
